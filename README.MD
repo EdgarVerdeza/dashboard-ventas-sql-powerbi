@@ -1,6 +1,6 @@
 # Dashboard de Ventas
 
-![Dashboard de Ventas](images/dashboard.png)
+![Dashboard de Ventas](dashboard.png)
 
 ## Descripción
 
