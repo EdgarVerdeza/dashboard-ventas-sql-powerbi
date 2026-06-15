@@ -1,4 +1,6 @@
-# Dashboard de Ventas Empresariales
+# Dashboard de Ventas
+
+![Dashboard de Ventas](images/dashboard.png)
 
 ## Descripción
 
